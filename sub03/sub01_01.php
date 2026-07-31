@@ -1,0 +1,22 @@
+<?php
+	$m1 = 3;
+	$m2 = 2;
+	$m3 = 1;
+
+	include("../inc/top.php" );
+	include("../inc/sub_top.php" );
+?>
+
+			<div class="">
+				<div class="pdinner">
+
+					<?=$wait?>
+
+				</div>
+			</div>
+
+
+		</div><!--subcon-->
+	</div><!--subwrap-->
+
+<? include("../inc/footer.php" )?>
